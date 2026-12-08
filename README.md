@@ -1,0 +1,2 @@
+# SchichtCockpit
+Dein digitaler Schichtplaner
